@@ -2,6 +2,10 @@
 
 https://invisible-island.net/vttest/
 
+### Hacking
+
+Escape sequences are parsed in `Vt102Emulation::receiveChar()`. Most sequences are handled in `Vt102Emulation::processToken()`, and operating system commands (OSC) are handled in `Vt102Emulation::processWindowAttributeChange()`.
+
 ### TODOs
 
 * OSC 4 (Change Color Number) https://github.com/lxqt/qtermwidget/issues/340
